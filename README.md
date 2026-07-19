@@ -1,7 +1,5 @@
 # SQL Data Analytics Project
 
-[Data_analysis_queries.sql](https://github.com/user-attachments/files/30170015/Data_analysis_queries.sql)
-
 End-to-end SQL analysis on a sales data warehouse (customers, products, and sales fact tables), covering exploratory analysis, business metrics, ranking analysis, time-series trends, and advanced window functions.
 
 ## Dataset
